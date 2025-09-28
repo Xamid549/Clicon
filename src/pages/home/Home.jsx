@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import HEader from "../../componets/Header/HEader";
+import Header from "../../componets/Header/Header";
 import "./home.css";
 
 function Contact() {
